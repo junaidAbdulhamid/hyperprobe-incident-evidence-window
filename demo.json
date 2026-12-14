@@ -1,0 +1,12 @@
+{
+  "start": "2026-12-14T12:00:00Z",
+  "end": "2026-12-14T12:10:00Z",
+  "revision": "release-b",
+  "replicas": ["east", "west"],
+  "observations": [
+    {"id":"captured-east", "replica":"east", "at":"2026-12-14T12:00:00Z", "revision":"release-b"},
+    {"id":"stale-west", "replica":"west", "at":"2026-12-14T11:59:59Z", "revision":"release-b"},
+    {"id":"old-west", "replica":"west", "at":"2026-12-14T12:01:00Z", "revision":"release-a"},
+    {"id":"extra-north", "replica":"north", "at":"2026-12-14T12:02:00Z", "revision":"release-b"}
+  ]
+}
